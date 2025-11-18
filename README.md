@@ -26,6 +26,7 @@ This script reads a list of IP addresses from a file, pings each one, displays t
 Check Python version:
 
 
+Before Usage this code please input your IP address in the Devices.txt and then ....
 Usage:
 python check_devices.py
 
